@@ -27,7 +27,7 @@
 
   <section class="prose">
     <h1>Privacy Policy</h1>
-    <p>Effective date: June 11, 2026. This policy covers the <strong>Asset Sale Watch</strong> browser extension and this website.</p>
+    <p>Updated November 23, 2026 for version 0.8.3. This policy covers the <strong>Asset Sale Watch</strong> browser extension and this website.</p>
 
     <h2>The short version</h2>
     <p>Asset Sale Watch is a local-first tool. Your data stays in your browser. We do not collect, transmit, sell, or share any personal data. There are no accounts, no analytics, and no telemetry — in the extension or on this website.</p>
@@ -39,8 +39,9 @@
     <ul>
       <li>Assets you watch: product IDs, publisher IDs, titles, prices, sale metadata, and any notes and tags you add.</li>
       <li>Publishers you watch and the sale items already reported to you.</li>
-      <li>Cached discovery results (new-release sales and new assets) and cached asset descriptions you request.</li>
-      <li>Your settings: alert preferences, refresh interval, filters, theme, and dismissed items.</li>
+      <li>Cached discovery results, Flash Deal schedules and reminders, and cached asset descriptions you request.</li>
+      <li>Target prices, observed price history, and the assets you select when importing a Unity wishlist page.</li>
+      <li>Your settings, including alert preferences, refresh interval, filters, theme, affiliate-sharing preference, and dismissed items.</li>
     </ul>
     <p>None of this leaves your device unless you choose to export a backup, which is a plain JSON file saved by your browser to a location you pick. The extension never uploads backups or watch lists anywhere.</p>
 
@@ -50,10 +51,12 @@
       <li><code>https://assetstore.unity.com/*</code> — Asset Store pages and the store's public search-token endpoint.</li>
       <li><code>https://unitytechnologiesproductionmkahteav.org.coveo.com/*</code> — the search backend used by the Asset Store website itself.</li>
     </ul>
-    <p>These requests are made without credentials and contain no personal identifiers — only the public product or publisher being looked up. As with any web request, those servers see your IP address. No other endpoints are contacted.</p>
+    <p>These lookups request public product, publisher, or sale metadata. Thumbnails load from the image URLs supplied by Unity. As with any web request, the servers receive your IP address. Wishlist preview reads the items already displayed on the open Unity page. Assets you choose are saved locally and checked using the same public metadata as other watched assets.</p>
 
     <h3>Affiliate links</h3>
-    <p>Outbound Unity Asset Store links that you click inside the extension's own interface may include an affiliate identifier. If you buy through such a link, we earn a commission at no extra cost to you. This is disclosed in the extension UI near those links. Affiliate tags are only ever added to links you deliberately click inside the extension — the extension never modifies, injects into, or rewrites the Asset Store pages you browse. Share and copy features intentionally produce clean, non-affiliate links.</p>
+    <p>In version 0.7.3, ordinary asset and publisher links, Copy Link, and some share formats may include our affiliate identifier. Choose the Clean link format to share a URL without it.</p>
+    <p>In version 0.8.3, when you open a verified active deal, the link may include our affiliate identifier. If you buy through it, we may earn a commission at no extra cost to you. Copy Link gives you a clean Unity URL. Generic publisher pages and full-price assets also use clean links.</p>
+    <p>Affiliate sharing starts on for eligible deals. You can turn it off before copying a post or exporting a digest, and the extension remembers your choice on this device. Shared text includes a disclosure whenever it contains an affiliate link. These links can use Unity's <code>af.unity.com</code> redirect service. The Clean link and Reddit-safe formats always use clean URLs.</p>
 
     <h3>Permissions, in plain language</h3>
     <ul>
